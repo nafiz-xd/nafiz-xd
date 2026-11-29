@@ -54,6 +54,12 @@ Hi, I'm Nafiz Bin Azad<br>CSE Student at Southeast University (SEU), Dhaka<br>�
 | **Emergency Numbers BD** | Verified emergency numbers for Bangladesh — 999, police, fire, ambulance & hospitals with one-tap call | [Live](https://nafiz-xd.github.io/emergency-numbers-bd/) · [Code](https://github.com/nafiz-xd/emergency-numbers-bd) |
 | **Street Food Finder BD** | Dhaka street food spots with real photos, area & price filters, ratings & Google Maps links | [Live](https://nafiz-xd.github.io/street-food-finder-bd/) · [Code](https://github.com/nafiz-xd/street-food-finder-bd) |
 | **Bangla Font Converter** | Bijoy ↔ Unicode Bangla converter with live preview, copy button & quick phrases | [Live](https://nafiz-xd.github.io/bangla-font-converter/) · [Code](https://github.com/nafiz-xd/bangla-font-converter) |
+| **Courier Charge Comparer BD** | Parcel courier charge comparer — Sundarban, SA Paribahan, Pathao, RedX, Paperfly & Steadfast, with cheapest & fastest verdicts | [Live](https://nafiz-xd.github.io/courier-charge-comparer-bd/) · [Code](https://github.com/nafiz-xd/courier-charge-comparer-bd) |
+| **Waterlog Route BD** | Dhaka monsoon waterlogging guide — 20 reported spots with dry alternate routes & map | [Live](https://nafiz-xd.github.io/waterlog-route-bd/) · [Code](https://github.com/nafiz-xd/waterlog-route-bd) |
+| **Solar ROI BD** | Rooftop solar ROI calculator — cost, savings, payback period & load-shedding backup hours | [Live](https://nafiz-xd.github.io/solar-roi-bd/) · [Code](https://github.com/nafiz-xd/solar-roi-bd) |
+| **Admission Test Analyzer** | Mock test analyzer — weak-topic detection, predicted score range & a weekly study plan | [Live](https://nafiz-xd.github.io/admission-test-analyzer/) · [Code](https://github.com/nafiz-xd/admission-test-analyzer) |
+| **Shifting Cost BD** | Dhaka house-shifting cost estimator — truck, labour & packing by distance, items & floor | [Live](https://nafiz-xd.github.io/shifting-cost-bd/) · [Code](https://github.com/nafiz-xd/shifting-cost-bd) |
+| **Heritage Walk BD** | Bangladesh heritage walk planner — 40 sites across 8 divisions with a Leaflet map & route planner | [Live](https://nafiz-xd.github.io/heritage-walk-bd/) · [Code](https://github.com/nafiz-xd/heritage-walk-bd) |
 
 ⭐ **Featured:** Hall Manager — built for a real user (my father, hall in-charge at Pabna Textile Engineering College) and used with real student data.
 
