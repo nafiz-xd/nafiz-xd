@@ -60,6 +60,11 @@ Hi, I'm Nafiz Bin Azad<br>CSE Student at Southeast University (SEU), Dhaka<br>�
 | **Admission Test Analyzer** | Mock test analyzer — weak-topic detection, predicted score range & a weekly study plan | [Live](https://nafiz-xd.github.io/admission-test-analyzer/) · [Code](https://github.com/nafiz-xd/admission-test-analyzer) |
 | **Shifting Cost BD** | Dhaka house-shifting cost estimator — truck, labour & packing by distance, items & floor | [Live](https://nafiz-xd.github.io/shifting-cost-bd/) · [Code](https://github.com/nafiz-xd/shifting-cost-bd) |
 | **Heritage Walk BD** | Bangladesh heritage walk planner — 40 sites across 8 divisions with a Leaflet map & route planner | [Live](https://nafiz-xd.github.io/heritage-walk-bd/) · [Code](https://github.com/nafiz-xd/heritage-walk-bd) |
+| **Course Prerequisite Mapper BD** | CSE course prerequisite graph — mark done to unlock, add own courses | [Live](https://nafiz-xd.github.io/course-prerequisite-mapper-bd/) · [Code](https://github.com/nafiz-xd/course-prerequisite-mapper-bd) |
+| **Garments Overtime Pay Checker BD** | Labour Act s.108 overtime checker — (basic+DA) ÷208 ×2 ×hours, payslip difference | [Live](https://nafiz-xd.github.io/garments-overtime-pay-checker-bd/) · [Code](https://github.com/nafiz-xd/garments-overtime-pay-checker-bd) |
+| **Freelance Client Timezone Planner BD** | Dhaka to client timezone meeting planner, best-slot finder | [Live](https://nafiz-xd.github.io/freelance-client-timezone-planner-bd/) · [Code](https://github.com/nafiz-xd/freelance-client-timezone-planner-bd) |
+| **PC Build Compatibility Checker BD** | Socket/RAM/PSU/GPU-length compatibility checker | [Live](https://nafiz-xd.github.io/pc-build-compatibility-checker-bd/) · [Code](https://github.com/nafiz-xd/pc-build-compatibility-checker-bd) |
+| **Load Shedding Planner BD** | User-entered outage schedule planner — countdown + plan cards | [Live](https://nafiz-xd.github.io/load-shedding-planner-bd/) · [Code](https://github.com/nafiz-xd/load-shedding-planner-bd) |
 
 ⭐ **Featured:** Hall Manager — built for a real user (my father, hall in-charge at Pabna Textile Engineering College) and used with real student data.
 
